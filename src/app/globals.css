@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+:root {
+  /* Neutrals */
+  --surface: #f5f1ec;
+  --surface-warm: #eee7e0;
+  --surface-tinted: #e8e2da;
+  --muted-surface: #e3dcd3;
+  --elevated: #faf7f3;
+  --ink: #171514;
+  --ink-soft: #2a2623;
+  --ink-band: #171514;
+  --ink-band-elevated: #2a2623;
+  --muted: #625c57;
+  --muted-on-dark: #b8b0a8;
+  --on-dark: #f5f1ec;
+  --on-dark-soft: #d4cdc4;
+  --border: #d8d1ca;
+  --border-soft: #e5dfd8;
+  --border-on-dark: rgb(255 255 255 / 0.12);
+
+  /* Signal spectrum */
+  --signal-terracotta: #b65c4a;
+  --signal-rust: #8f4a3a;
+  --signal-amber: #c8923e;
+  --signal-sand: #d9b77a;
+  --signal-sage: #92a37e;
+  --signal-olive: #73846a;
+  --signal-teal-sage: #6e8e8b;
+
+  /* Chip / badge tints */
+  --signal-terracotta-tint: rgb(182 92 74 / 0.14);
+  --signal-amber-tint: rgb(200 146 62 / 0.16);
+  --signal-sand-tint: rgb(217 183 122 / 0.2);
+  --signal-sage-tint: rgb(146 163 126 / 0.16);
+  --signal-watch-tint: rgb(217 183 122 / 0.12);
+
+  /* Section-level atmospheric fields (stronger) */
+  --signal-terracotta-field: rgb(182 92 74 / 0.24);
+  --signal-amber-field: rgb(200 146 62 / 0.18);
+  --signal-sage-field: rgb(146 163 126 / 0.22);
+  --signal-olive-field: rgb(115 132 106 / 0.2);
+
+  --shadow-soft: 0 1px 2px rgb(23 21 20 / 5%), 0 6px 20px rgb(23 21 20 / 6%);
+  --shadow-panel: 0 1px 1px rgb(23 21 20 / 4%), 0 16px 48px rgb(23 21 20 / 8%);
+  --shadow-float: 0 28px 70px rgb(23 21 20 / 12%), 0 10px 24px rgb(23 21 20 / 7%);
+  --shadow-premium: 0 32px 80px rgb(23 21 20 / 14%), 0 12px 32px rgb(23 21 20 / 8%);
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-warm: var(--surface-warm);
+  --color-surface-tinted: var(--surface-tinted);
+  --color-muted-surface: var(--muted-surface);
+  --color-elevated: var(--elevated);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-band: var(--ink-band);
+  --color-ink-band-elevated: var(--ink-band-elevated);
+  --color-muted: var(--muted);
+  --color-muted-on-dark: var(--muted-on-dark);
+  --color-on-dark: var(--on-dark);
+  --color-on-dark-soft: var(--on-dark-soft);
+  --color-border: var(--border);
+  --color-border-soft: var(--border-soft);
+  --color-border-on-dark: var(--border-on-dark);
+  --color-signal-terracotta: var(--signal-terracotta);
+  --color-signal-rust: var(--signal-rust);
+  --color-signal-amber: var(--signal-amber);
+  --color-signal-sand: var(--signal-sand);
+  --color-signal-sage: var(--signal-sage);
+  --color-signal-olive: var(--signal-olive);
+  --color-signal-teal-sage: var(--signal-teal-sage);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-soft: var(--shadow-soft);
+  --shadow-panel: var(--shadow-panel);
+  --shadow-float: var(--shadow-float);
+  --shadow-premium: var(--shadow-premium);
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  overflow-x: clip;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--signal-terracotta) 18%, transparent);
+}
+
+@layer utilities {
+  .eyebrow {
+    @apply text-[0.6875rem] font-medium tracking-[0.14em] text-muted uppercase;
+  }
+
+  .eyebrow-on-dark {
+    @apply text-[0.6875rem] font-medium tracking-[0.14em] text-muted-on-dark uppercase;
+  }
+
+  .section-lead {
+    @apply text-lg leading-[1.65] text-muted md:text-[1.125rem];
+  }
+
+  .section-lead-on-dark {
+    @apply text-lg leading-[1.65] text-on-dark-soft md:text-[1.125rem];
+  }
+
+  .panel {
+    @apply rounded-2xl border border-border/70 bg-elevated shadow-panel;
+  }
+
+  .panel-inset {
+    @apply rounded-xl border border-border-soft bg-surface-warm/80;
+  }
+
+  .panel-glass {
+    @apply rounded-2xl border border-border-on-dark bg-white/[0.06] shadow-panel backdrop-blur-sm;
+  }
+
+  .panel-glass-light {
+    @apply rounded-2xl border border-white/50 bg-white/72 shadow-float backdrop-blur-md;
+  }
+
+  .hero-canvas {
+    background: var(--elevated);
+  }
+
+  .category-band {
+    background: var(--surface-tinted);
+  }
+
+  .pilot-band {
+    background: var(--elevated);
+  }
+
+  .section-dark-glow {
+    background:
+      radial-gradient(ellipse 50% 60% at 0% 50%, rgb(182 92 74 / 0.14), transparent 55%),
+      radial-gradient(ellipse 45% 55% at 100% 40%, rgb(146 163 126 / 0.12), transparent 50%),
+      var(--ink-band);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
