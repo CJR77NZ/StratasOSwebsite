@@ -41,7 +41,7 @@ const doesNotRequire = [
 
 const fitChecklist = [
   "Multiple buildings under management.",
-  "Principal interest in portfolio visibility.",
+  "Principal interest in seeing which buildings need attention.",
   "Managers under communication pressure.",
   "Willingness to test guided setup and provide feedback.",
   "Interest in better operational records and safer communication handling.",

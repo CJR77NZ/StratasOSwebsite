@@ -28,21 +28,21 @@ const researchMethod = [
 ];
 
 const whyItMatters = [
-  "Earlier visibility.",
+  "Earlier intervention.",
   "Better manager support.",
   "Safer communication handling.",
-  "Stronger operational records.",
+  "Stronger defensible issue records.",
   "Reduced expensive surprises.",
 ];
 
 const building = [
   {
-    title: "Communication Risk Intelligence",
-    copy: "The category StrataOS is establishing for strata portfolios.",
+    title: "Portfolio risk brief",
+    copy: "See which buildings are carrying unresolved communication pressure.",
   },
   {
-    title: "Portfolio pressure visibility",
-    copy: "Building-level attention for principals without manager surveillance.",
+    title: "Buildings needing attention",
+    copy: "Building-level attention with source-backed communication context — not manager surveillance.",
   },
   {
     title: "Recommended next actions",
@@ -53,12 +53,12 @@ const building = [
     copy: "Safer communication support with humans in control of every send.",
   },
   {
-    title: "Defensible operational records",
+    title: "Defensible issue records",
     copy: "Timelines that show what was known, recommended, and done.",
   },
   {
-    title: "Benchmarkable research base",
-    copy: "Anonymised, source-backed findings that can be reviewed and reproduced.",
+    title: "Communication Risk Intelligence",
+    copy: "The category behind the product — reading escalation signals in everyday communications.",
   },
 ];
 
@@ -102,18 +102,19 @@ export function WhitePaperPageContent() {
         <SimpleList items={whyItMatters} />
       </ContentSection>
 
-      <ContentSection eyebrow="Product direction" title="What StrataOS is building" tone="elevated">
+      <ContentSection eyebrow="Product direction" title="What StrataOS delivers" tone="elevated">
         <ItemGrid items={building} columns={3} />
       </ContentSection>
 
       <section className="border-t border-border/40 bg-surface-warm py-14 md:py-16">
         <div className="mx-auto max-w-2xl px-6 text-center md:px-8">
           <h2 className="text-[1.625rem] font-semibold leading-[1.15] tracking-[-0.02em] text-ink md:text-[2rem]">
-            From research to operational visibility
+            From research to the live portfolio risk brief
           </h2>
           <p className="section-lead mx-auto mt-4 max-w-lg">
             StrataOS is built around the insight that escalation pressure often appears in
-            ordinary communications long before it becomes formal.
+            ordinary communications long before it becomes formal — and turns that into
+            building attention, recommended next actions, and defensible records.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <ButtonLink href="#findings" variant="secondary">

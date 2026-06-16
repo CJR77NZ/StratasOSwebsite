@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "StrataOS",
-  tagline: "Communication Risk Intelligence for strata portfolios",
+  tagline: "A live portfolio risk brief for strata firms",
   description:
-    "StrataOS helps strata principals identify communication risk across buildings, support managers under pressure, and build the operational record of what happened.",
+    "StrataOS turns strata communications into a live portfolio risk brief — buildings needing attention, recommended next actions, manager-reviewed draft replies, and defensible issue records.",
   pilotCta: "Apply for guided pilot access",
   howItWorksCta: "See how it works",
   howItWorksHref: "/product#how-it-works",

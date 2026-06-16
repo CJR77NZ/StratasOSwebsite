@@ -16,7 +16,7 @@ export function HeroSection() {
             </h1>
             <p className="section-lead mt-5 max-w-[36rem] md:mt-6">
               StrataOS analyses operational communications across your portfolio and shows
-              which buildings need attention, why the risk is building, what action should
+              which buildings need attention, why risk is building, what action should
               happen next, and what record proves what was done.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">

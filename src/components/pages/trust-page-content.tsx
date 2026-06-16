@@ -16,7 +16,6 @@ const trustBoundaries = [
   "StrataOS does not automatically send replies.",
   "StrataOS does not score managers.",
   "StrataOS does not replace source records.",
-  "StrataOS does not turn dashboards into source truth.",
   "StrataOS does not replace professional judgement.",
 ];
 

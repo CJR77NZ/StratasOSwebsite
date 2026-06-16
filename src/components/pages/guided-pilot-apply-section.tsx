@@ -21,6 +21,10 @@ export function GuidedPilotApplySection({ id = "apply" }: GuidedPilotApplySectio
             self-serve launch. Submitting interest helps us review fit; it does not guarantee
             pilot acceptance.
           </p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            Submitting interest does not connect your inbox or share customer communications.
+            Guided setup only begins after review and consent.
+          </p>
         </header>
         <div className="mt-8 md:mt-10">
           <GuidedPilotApplicationForm />

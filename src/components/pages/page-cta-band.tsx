@@ -11,8 +11,8 @@ type PageCtaBandProps = {
 
 export function PageCtaBand({
   id,
-  title = "Ready to explore Communication Risk Intelligence?",
-  subtitle = "Apply for guided pilot access to test StrataOS with your portfolio.",
+  title = "Ready to test a live portfolio risk brief?",
+  subtitle = "Apply for guided pilot access to see which buildings need attention on your own strata communications.",
   ctaHref = siteConfig.pilotApplyHref,
   ctaLabel = siteConfig.pilotCta,
 }: PageCtaBandProps) {

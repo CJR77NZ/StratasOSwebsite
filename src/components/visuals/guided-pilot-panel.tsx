@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site-config";
 const pilotIncludes = [
   { label: "Assisted setup", detail: "Guided configuration for your firm" },
   { label: "Guided onboarding", detail: "Structured first weeks with our team" },
-  { label: "First risk brief review", detail: "Portfolio visibility walkthrough" },
+  { label: "First risk brief review", detail: "Live portfolio risk brief walkthrough" },
   { label: "Structured feedback", detail: "Regular sessions to refine the pilot" },
 ];
 
@@ -14,7 +14,7 @@ const fitGroups = [
     title: "Portfolio context",
     items: [
       "Multiple buildings under management",
-      "Principal interest in portfolio visibility",
+      "Principal interest in buildings needing attention",
       "Recurring complaints or escalation pressure",
     ],
   },

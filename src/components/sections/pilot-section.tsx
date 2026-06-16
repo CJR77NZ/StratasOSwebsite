@@ -9,7 +9,7 @@ export function PilotSection() {
       className="pilot-band !pb-12 md:!pb-14"
       eyebrow="Guided pilot"
       title="Join the guided StrataOS pilot."
-      subtitle="The pilot is designed for principals who want earlier visibility into building pressure, better support for managers, and clearer operational records."
+      subtitle="The pilot is designed for principals who want a live portfolio risk brief — which buildings need attention, recommended next actions, draft replies, and defensible issue records."
       headerClassName="max-w-2xl"
     >
       <GuidedPilotPanel />
